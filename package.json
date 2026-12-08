@@ -4,9 +4,15 @@
   "scripts": {
     "build": "wp-scripts build src/js/mai-popups.js src/js/editor.js --output-path=build",
     "start": "wp-scripts start src/js/mai-popups.js src/js/editor.js --output-path=build",
-    "test:unit": "wp-scripts test-unit-js"
+    "test:unit": "wp-scripts test-unit-jest --config jest.config.js"
   },
   "devDependencies": {
-    "@wordpress/scripts": "^30.0.0"
+    "@babel/core": "^7.29.17",
+    "@wordpress/babel-preset-default": "^8.56.0",
+    "@wordpress/jest-preset-default": "^14.2.0",
+    "@wordpress/scripts": "^37.3.0",
+    "babel-jest": "^30.5.2",
+    "jest": "^30.5.2",
+    "jest-environment-jsdom": "^30.5.2"
   }
 }

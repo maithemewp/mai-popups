@@ -3,11 +3,11 @@
         "yahnis-elsts/plugin-update-checker": "^6"
     },
     "require-dev": {
-        "pestphp/pest": "^3.5",
-        "brain/monkey": "^2.6",
+        "pestphp/pest": "^3.8",
+        "brain/monkey": "^2.8",
         "mockery/mockery": "^1.6",
-        "phpstan/phpstan": "^2.1",
-        "php-stubs/wordpress-stubs": "^6.7",
+        "phpstan/phpstan": "^2.4",
+        "php-stubs/wordpress-stubs": "^7.1",
         "bizbudding/deployable-guard": "^1"
     },
     "autoload": {
@@ -23,11 +23,14 @@
     "config": {
         "allow-plugins": {
             "pestphp/pest-plugin": true
+        },
+        "platform": {
+            "php": "8.2"
         }
     },
     "scripts": {
         "test": "pest",
-        "stan": "phpstan analyse",
+        "stan": "phpstan analyse --memory-limit=1G",
         "install-git-hooks": [
             "sh -c 'test -f vendor/bin/deployable-guard && php vendor/bin/deployable-guard install-hook || true'"
         ],
