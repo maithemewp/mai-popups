@@ -12,7 +12,7 @@
     },
     "autoload": {
         "psr-4": {
-            "Mai\\Popups\\": "src/"
+            "Mai\\Popups\\": "inc/classes/"
         }
     },
     "autoload-dev": {

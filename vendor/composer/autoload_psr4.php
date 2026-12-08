@@ -6,5 +6,5 @@ $vendorDir = dirname(__DIR__);
 $baseDir = dirname($vendorDir);
 
 return array(
-    'Mai\\Popups\\' => array($baseDir . '/src'),
+    'Mai\\Popups\\' => array($baseDir . '/inc/classes'),
 );

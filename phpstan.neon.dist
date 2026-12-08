@@ -6,8 +6,7 @@ parameters:
     paths:
         - mai-popups.php
         - blocks
-        - includes
-        - src
+        - inc
     bootstrapFiles:
         - vendor/php-stubs/wordpress-stubs/wordpress-stubs.php
     scanFiles:
@@ -17,6 +16,6 @@ parameters:
         # which never happens for ACF since it is not in vendor/).
         - tests/stubs/acf.php
         # Plugin constants are define()'d at runtime in mai-popups.php; scan so
-        # PHPStan can resolve references to them in src/.
+        # PHPStan can resolve references to them in inc/.
         - tests/stubs/constants.php
     treatPhpDocTypesAsCertain: false

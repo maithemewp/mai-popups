@@ -3,7 +3,7 @@ Updated: 2026-12-08 by Claude (Opus 5.5)
 
 ## Now
 
-0.6.2 is released (PUC 6.0 landed on `develop` after it). `develop` carries the fleet "current and consistent" pass: Composer resolves on `config.platform.php` 8.2 (the `Requires PHP` header), Pest stays on 3 (the newest that resolves on 8.2), `@wordpress/scripts` 37 with the Jest suite kept through `test-unit-jest`, PHPStan moved to `phpstan.neon.dist` at level 6 with a one-error baseline and a CI workflow, and the fleet exclusion list in `.distignore`. `.gitattributes` keeps its own older list for now (see Blocked).
+0.6.2 is released (PUC 6.0 landed on `develop` after it). `develop` carries the fleet "current and consistent" pass: Composer resolves on `config.platform.php` 8.2 (the `Requires PHP` header), Pest stays on 3 (the newest that resolves on 8.2), `@wordpress/scripts` 37 with the Jest suite kept through `test-unit-jest`, PHPStan moved to `phpstan.neon.dist` at level 6 with a one-error baseline and a CI workflow, the fleet exclusion list in `.distignore`, and the PHP moved out of `src/` to the scaffold layout (classes in `inc/classes/`, the procedural shim in `inc/functions.php`). `.gitattributes` keeps its own older list for now (see Blocked).
 
 ## Next
 
@@ -23,7 +23,8 @@ Updated: 2026-12-08 by Claude (Opus 5.5)
 
 ## Gotchas
 
-- The block is an ACF block (`acf/mai-popup`), so ACF Pro (bundled with Mai Engine) must be active for it to register.
+- The block is an ACF block (`acf/mai-popup`), so ACF Pro must be active for it to register.
+- Layout: `src/` holds only the wp-scripts sources (`src/js`, `src/css`). PHP lives in `inc/`: PSR-4 `Mai\Popups\` maps to `inc/classes/`, and the main file includes every top-level `inc/*.php`.
 - PHPStan stubs for ACF and the runtime constants live in `tests/stubs/`, listed under `scanFiles`. Never put stubs in a shipped directory.
 - `wp-scripts test-unit-js` runs Vitest since wp-scripts 37. The JS suite is Jest: keep `test-unit-jest --config jest.config.js`.
 - `patchwork.json` (Brain Monkey's `strtotime` redefinition) must stay at the repo root for the Pest suite. The fleet `.distignore` does not list it, so it ships; it is harmless.

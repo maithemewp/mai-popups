@@ -20,7 +20,7 @@ class ComposerStaticInitdca8d1b624a017eb229ff93df3bcc0b8
     public static $prefixDirsPsr4 = array (
         'Mai\\Popups\\' =>
         array (
-            0 => __DIR__ . '/../..' . '/src',
+            0 => __DIR__ . '/../..' . '/inc/classes',
         ),
     );
 
