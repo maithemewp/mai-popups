@@ -12,7 +12,7 @@ Updated: 2026-12-08 by Claude (Opus 5.5)
 ## Blocked / waiting on
 
 - `hamcrest/hamcrest-php` is held at 2.1: mockery 1.6.15 allows 3, a transitive major not approved in the fleet plan.
-- `.gitattributes` is held on its pre-pass list, which keeps `/src/js`, `/src/css` and `patchwork.json` out of the update zipball and the fleet file does not. Waiting on Mike: adopt the fleet file (those then ship) or keep the extra lines. Until then the zipball also carries `STATE.md`, `phpstan.neon.dist`, `phpstan-baseline.neon`, `jest.config.js`, `.distignore` and `.github/`.
+- `.gitattributes` is held on its pre-pass list, which keeps `/src/css` and `patchwork.json` out of the update zipball; the fleet file covers `/src/js` but not those two. Waiting on Mike: adopt the fleet file (those then ship) or keep the extra lines. Until then the zipball also carries `STATE.md`, `phpstan.neon.dist`, `phpstan-baseline.neon`, `jest.config.js`, `.distignore` and `.github/`.
 
 ## Verify
 
