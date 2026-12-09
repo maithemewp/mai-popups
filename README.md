@@ -91,7 +91,7 @@ add_filter( 'mai_popup_default_args', function( $defaults ) {
 
 ## Development
 
-Built with `@wordpress/scripts`. Source lives in `src/` and is compiled to `build/`.
+Built with `@wordpress/scripts`. The JS and CSS source lives in `src/` and is compiled to `build/`. The PHP lives in `inc/`, with the classes in `inc/classes/`.
 
 ```bash
 npm install
