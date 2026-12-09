@@ -1,0 +1,7 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Static property Mai_Popups_Plugin\:\:\$instance \(Mai_Popups_Plugin\) in isset\(\) is not nullable\.$#'
+			identifier: isset.property
+			count: 1
+			path: mai-popups.php

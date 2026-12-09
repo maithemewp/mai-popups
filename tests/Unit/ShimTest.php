@@ -3,7 +3,7 @@
 beforeEach( function () {
     maipopups_stub_wp_helpers();
     if ( ! defined( 'ABSPATH' ) ) { define( 'ABSPATH', '/tmp/' ); }
-    require_once dirname( __DIR__, 2 ) . '/includes/functions.php';
+    require_once dirname( __DIR__, 2 ) . '/inc/functions.php';
 } );
 
 test( 'maipopups_get_defaults returns the defaults with the filter applied', function () {

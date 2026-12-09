@@ -4,7 +4,7 @@
  * Plugin Name:        Mai Popups
  * Plugin URI:         https://bizbudding.com/mai-theme/
  * Description:        A lightweight and flexible popup, slideup, notice, and hello bar block.
- * Version:            0.6.2
+ * Version:            0.6.3
  * Requires at least:  6.9
  * Requires PHP:       8.2
  *
@@ -16,7 +16,7 @@
 if ( ! defined( 'ABSPATH' ) ) exit;
 
 // Must be at the top of the file.
-use YahnisElsts\PluginUpdateChecker\v5\PucFactory;
+use YahnisElsts\PluginUpdateChecker\v6\PucFactory;
 
 /**
  * Main Mai_Popups_Plugin Class.
@@ -94,7 +94,7 @@ final class Mai_Popups_Plugin {
 	private function setup_constants() {
 		// Plugin version.
 		if ( ! defined( 'MAI_POPUPS_VERSION' ) ) {
-			define( 'MAI_POPUPS_VERSION', '0.6.2' );
+			define( 'MAI_POPUPS_VERSION', '0.6.3' );
 		}
 
 		// Plugin Folder Path.
@@ -129,7 +129,7 @@ final class Mai_Popups_Plugin {
 		// Include vendor libraries.
 		require_once __DIR__ . '/vendor/autoload.php';
 		// Includes.
-		foreach ( glob( MAI_POPUPS_PLUGIN_DIR . 'includes/*.php' ) as $file ) { include $file; }
+		foreach ( glob( MAI_POPUPS_PLUGIN_DIR . 'inc/*.php' ) as $file ) { include $file; }
 		// Blocks.
 		include MAI_POPUPS_PLUGIN_DIR . 'blocks/mai-popup/block.php';
 	}
@@ -158,7 +158,7 @@ final class Mai_Popups_Plugin {
 	 */
 	public function updater() {
 		// Bail if plugin updater is not loaded.
-		if ( ! class_exists( 'YahnisElsts\PluginUpdateChecker\v5\PucFactory' ) ) {
+		if ( ! class_exists( 'YahnisElsts\PluginUpdateChecker\v6\PucFactory' ) ) {
 			return;
 		}
 

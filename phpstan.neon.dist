@@ -1,0 +1,21 @@
+includes:
+    - phpstan-baseline.neon
+
+parameters:
+    level: 6
+    paths:
+        - mai-popups.php
+        - blocks
+        - inc
+    bootstrapFiles:
+        - vendor/php-stubs/wordpress-stubs/wordpress-stubs.php
+    scanFiles:
+        # ACF is an optional external dependency, not installed via Composer.
+        # Scanning the stub registers its functions so PHPStan can resolve them
+        # (stubFiles only re-types symbols PHPStan already discovered elsewhere,
+        # which never happens for ACF since it is not in vendor/).
+        - tests/stubs/acf.php
+        # Plugin constants are define()'d at runtime in mai-popups.php; scan so
+        # PHPStan can resolve references to them in inc/.
+        - tests/stubs/constants.php
+    treatPhpDocTypesAsCertain: false
