@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.6.3 (12/9/26)
+* Changed: Updated the plugin updater to version 6.0.
+* Changed: Rebuilt the scripts and styles with `@wordpress/scripts` 37.
+* Changed: [Developers] The PHP now lives in `inc/`, with the classes in `inc/classes/`.
+
 ## 0.6.2 (9/21/26)
 * Fixed: Blocks inside a popup lost their stylesheets and scripts on WordPress 6.9+, so a cover block in a popup rendered unstyled unless the same block appeared elsewhere on the page (#13).
 
