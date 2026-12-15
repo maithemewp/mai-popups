@@ -16,7 +16,6 @@ Updated: 2026-12-09 by Claude (Opus 5.5)
 
 ## Verify
 
-- `zsh ~/Plugins/.agents/audit.sh mai-popups` prints only the plugin name, apart from the npm dev advisories and the Babel majors the Jest setup pins (same as mai-auth).
 - In a throwaway copy with a dev install: `vendor/bin/pest` (43 tests), `composer stan` (no errors), on PHP 8.2 and 8.4.
 - `npm ci && npm run test:unit` (13 tests) and `npm run build`.
 - `php <deployable-guard v1>/bin/deployable-guard check --root=.` prints OK.
