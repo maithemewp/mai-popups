@@ -1,9 +1,9 @@
 # State
-Updated: 2026-12-09 by Claude (Opus 5.5)
+Updated: 2026-12-31 by Claude (Opus 5.6)
 
 ## Now
 
-0.6.3 is released: the fleet "current and consistent" pass. That covers updater 6.0, Composer resolving on `config.platform.php` 8.2, `@wordpress/scripts` 37 with the Jest suite kept through `test-unit-jest`, PHPStan at level 6 with a one-error baseline in CI, the fleet `.distignore` and `.gitattributes`, and the PHP moved out of `src/` into `inc/`. 39 production sites ran 0.6.2 and update from the tag.
+0.6.4 is released: the PHP guard. On PHP older than 8.2 the plugin turns itself off with a Dashboard notice (`php-guard.php`) instead of a fatal. It builds with `@wordpress/scripts` 38, and the Jest suite runs through `test-unit-jest`. The PHP lives in `inc/`.
 
 ## Next
 
@@ -12,7 +12,7 @@ Updated: 2026-12-09 by Claude (Opus 5.5)
 ## Blocked / waiting on
 
 - `hamcrest/hamcrest-php` is held at 2.1: mockery 1.6.15 allows 3, a transitive major not approved in the fleet plan.
-- 7 dev-only Dependabot alerts (glob, minimatch, js-yaml, smol-toml, katex) come from the wp-scripts 37 and Jest 30 chains. They clear when those packages move.
+- The dev-only npm audit findings come from the wp-scripts 38 and Jest 30 chains. They clear when those packages move.
 
 ## Verify
 
