@@ -4,8 +4,9 @@
  * Plugin Name:        Mai Popups
  * Plugin URI:         https://bizbudding.com/mai-theme/
  * Description:        A lightweight and flexible popup, slideup, notice, and hello bar block.
- * Version:            0.6.3
+ * Version:            0.6.4
  * Requires at least:  6.9
+ * Tested up to:       7.2
  * Requires PHP:       8.2
  *
  * Author:             BizBudding
@@ -17,6 +18,16 @@ if ( ! defined( 'ABSPATH' ) ) exit;
 
 // Must be at the top of the file.
 use YahnisElsts\PluginUpdateChecker\v6\PucFactory;
+
+if (
+	is_readable( __DIR__ . '/php-guard.php' )
+	&& ! ( require __DIR__ . '/php-guard.php' )(
+		'8.2',
+		'Mai Popups'
+	)
+) {
+	return;
+}
 
 /**
  * Main Mai_Popups_Plugin Class.
@@ -94,7 +105,7 @@ final class Mai_Popups_Plugin {
 	private function setup_constants() {
 		// Plugin version.
 		if ( ! defined( 'MAI_POPUPS_VERSION' ) ) {
-			define( 'MAI_POPUPS_VERSION', '0.6.3' );
+			define( 'MAI_POPUPS_VERSION', '0.6.4' );
 		}
 
 		// Plugin Folder Path.

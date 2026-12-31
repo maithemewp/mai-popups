@@ -7,10 +7,9 @@
     "test:unit": "wp-scripts test-unit-jest --config jest.config.js"
   },
   "devDependencies": {
-    "@babel/core": "^7.29.17",
-    "@wordpress/babel-preset-default": "^8.56.0",
+    "@wordpress/babel-preset-default": "^10.4.1",
     "@wordpress/jest-preset-default": "^14.2.0",
-    "@wordpress/scripts": "^37.3.0",
+    "@wordpress/scripts": "^38.0.1",
     "babel-jest": "^30.5.2",
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2"
